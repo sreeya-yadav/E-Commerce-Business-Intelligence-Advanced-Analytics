@@ -1,1 +1,1 @@
-# Disease-outbreak-predictor
+# E-Commerce Business Intelligence & Advanced Analytics
